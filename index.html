@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche commerciale — Salon de coiffure MD COLOR</title>
+  <meta name="description" content="Fiche commerciale web de l'application MD COLOR — Gestion clientèle pour salon de coiffure : objectifs, avantages, fonctionnalités et offre tarifaire.">
+  <link rel="icon" href="images/favicon2.png" type="image/png">
+  <style>
+    :root{
+      --ink-1:#17151d;
+      --ink-2:#4a4657;
+      --bg:#0f0a16;
+      --panel:#ffffff;
+      --violet:#5a35ff;
+      --rose:#ffb6a1;
+      --or:#ffd15a;
+      --ring:rgba(90,53,255,.18);
+      --shadow:0 18px 50px rgba(0,0,0,.18);
+      --r-lg:18px; --r-md:14px; --r-sm:10px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; color:var(--ink-1);
+      font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial;
+      background:
+        radial-gradient(1200px 800px at 10% -10%, rgba(255,182,161,.10), transparent 60%),
+        radial-gradient(1200px 900px at 120% 10%, rgba(90,53,255,.12), transparent 60%),
+        linear-gradient(180deg, #120b1d, #0f0a16 60%, #120b1d);
+      -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    }
+    .wrap{max-width:980px; margin:40px auto; padding:24px;}
+    .brand{display:flex; align-items:center; gap:14px; margin-bottom:18px;}
+    .brand__logo{width:54px; height:54px; border-radius:50%; object-fit:cover; box-shadow:0 6px 16px rgba(0,0,0,.25)}
+    .brand__title{font-weight:900; font-size:clamp(1.4rem,3.4vw,2.1rem); color:#fff}
+    .sheet{background:var(--panel); border-radius:var(--r-lg); box-shadow:var(--shadow); border:1px solid rgba(0,0,0,.06); overflow:hidden}
+    .sheet__header{padding:28px 26px; color:#fff; background:linear-gradient(135deg, #2b1b41 0%, #3b2261 60%, #512a7d 100%);}
+    .h1{margin:0; font-size:clamp(1.6rem,4.2vw,2.2rem); font-weight:900}
+    .h2{margin:0 0 6px; font-size:clamp(1.05rem,3.6vw,1.25rem); font-weight:800; color:#fff; opacity:.85}
+    .sheet__body{padding:24px 26px; background:#fff}
+    p{margin:0 0 12px 0; font-size:1.02rem; line-height:1.62; color:var(--ink-1);}
+    .justify{ text-align:justify; text-justify:inter-word; hyphens:auto; }
+    .section{ margin:18px 0 10px; }
+    .section__title{ color:var(--violet); font-weight:900; font-size:1.15rem; margin:0 0 10px }
+    .ul{ margin:0; padding-left:18px }
+    .ul li{ margin:6px 0; line-height:1.6; color:var(--ink-1) }
+    .table{ width:100%; border-collapse:separate; border-spacing:0; box-shadow:0 10px 24px rgba(0,0,0,.06); border:1px solid #eee; border-radius:12px; overflow:hidden }
+    .table th{ background:var(--violet); color:#fff; padding:12px 14px; text-align:center; font-weight:800 }
+    .table td{ padding:12px 14px; vertical-align:top; background:#fff }
+    .table td, .table th{ border-bottom:1px solid #eee }
+    .table tr:last-child td{ border-bottom:none }
+    .table td:nth-child(1){ font-weight:700 }
+    .table td:nth-child(3){ text-align:center; white-space:nowrap }
+    .cta{ margin-top:18px; padding:18px; border-radius:12px; background:linear-gradient(180deg, rgba(90,53,255,.08), rgba(255,182,161,.08)); border:1px solid rgba(90,53,255,.18) }
+    .cta p{ margin:0 0 10px }
+    .btn{ display:inline-block; font-weight:900; padding:12px 18px; border-radius:999px; color:#fff; background:linear-gradient(135deg, var(--violet), #7a64ff); box-shadow:0 10px 28px rgba(90,53,255,.28); text-decoration:none }
+    .btn:hover{ filter:brightness(1.05) }
+    .sheet__footer{ padding:18px 26px; background:#faf9ff; border-top:1px solid #eee; color:var(--ink-2); font-size:.95rem }
+    @media print{body{background:#fff}.wrap{margin:0}.brand{display:none}.sheet{box-shadow:none;border:none}a.btn{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand" aria-hidden="true">
+      <img src="images/favicon2.png" alt="MD COLOR" class="brand__logo" loading="lazy">
+      <div class="brand__title">Salon de coiffure MD COLOR</div>
+    </div>
+
+    <article class="sheet">
+      <header class="sheet__header">
+        <p class="h2">Offre commerciale</p>
+        <h1 class="h1">Application de gestion clientèle — MD COLOR</h1>
+      </header>
+
+      <div class="sheet__body">
+        <section class="section">
+          <p class="justify">L’application <strong>MD COLOR — Gestion Clientèle</strong> est une solution numérique complète conçue spécialement pour les salons de coiffure modernes. <br>Elle permet de gérer efficacement la fidélité des clients tout en valorisant l’image de votre établissement.</p>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">🎯 Objectifs &amp; avantages</h2>
+          <ul class="ul">
+            <li class="justify">Enregistrer facilement chaque client avec ses coordonnées complètes.</li>
+            <li class="justify">Suivre ses visites et ses dépenses cumulées.</li>
+            <li class="justify">Calculer automatiquement un niveau de fidélité (Standard, Bronze, Argent, Or).</li>
+            <li class="justify">Offrir des promotions automatiques (50% de réduction tous les 700&nbsp;€ dépensés).</li>
+            <li class="justify">Identifier les 5 clients les plus fidèles pour les récompenser.</li>
+            <li class="justify">Générer et imprimer une carte de fidélité personnalisée.</li>
+            <li class="justify">Télécharger la liste des clients en format Excel (CSV).</li>
+            <li class="justify">Visualiser en temps réel vos statistiques (CA, visites, fidélité).</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">⚙️ Fonctionnalités principales</h2>
+          <p class="justify">L’application fonctionne directement depuis un navigateur web moderne, sans installation complexe.  <br> Toutes les données sont stockées localement de manière sécurisée. <br> Elle a été pensée pour être intuitive, rapide et adaptée aux besoins quotidiens d’un salon de coiffure.</p>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">💶 Proposition commerciale</h2>
+          <div style="overflow:auto">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Formule</th>
+                  <th>Description</th>
+                  <th>Tarif HT / TTC</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Licence de base</td>
+                  <td class="justify">Version clé en main de l’application <br> (installation locale, sans personnalisation spécifique).</td>
+                  <td>500&nbsp;€ HT<br>600&nbsp;€ TTC</td>
+                </tr>
+                <tr>
+                  <td>Licence personnalisée</td>
+                  <td class="justify">Application adaptée aux couleurs, logo et besoins spécifiques de votre salon MD COLOR, avec formation initiale.</td>
+                  <td>590&nbsp;€ HT<br>708&nbsp;€ TTC</td>
+                </tr>
+                <tr>
+                  <td>Licence premium</td>
+                  <td class="justify">Version hébergée avec sauvegarde cloud, mises à jour régulières et support prioritaire.</td>
+                  <td>1&nbsp;200&nbsp;€ HT<br>1&nbsp;440&nbsp;€ TTC</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style=\"font-size:0.9rem; color:#555; margin-top:6px;\">* Tarifs exprimés en euros, TVA (20%) incluse pour les montants TTC.</p>
+          <div class=\"cta\">
+            <p class="justify"><strong>Recommandation :</strong> la <strong>Licence personnalisée (590&nbsp;€ HT / 708&nbsp;€ TTC)</strong> est idéale pour votre salon <strong>MD COLOR</strong>.</p>
+            <a class="btn" href="Fiche_Commerciale_MD_COLOR.pdf" download target="_blank" rel="noopener">Télécharger la fiche PDF</a>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">📍 Contact</h2>
+          <p class="justify">Jean-Claude Lugo — 90 avenue du 15ᵉ corps d'armée, 83300 Draguignan (Var).</p>
+          <p><a class="btn" href="https://www.google.com/maps?q=90+avenue+du+15e+corps+d%27arm%C3%A9e+83300+Draguignan" target="_blank" rel="noopener">Ouvrir dans Google Maps</a></p>
+        </section>
+      </div>
+
+      <footer class="sheet__footer">
+        <div>
+          <strong>MD COLOR</strong> 
+          — Application de gestion clientèle • Démonstration privée. Pour toute question : 
+          <a href="mailto:ljc832016@gmail.com">ljc832016@gmail.com</a></div>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
